@@ -26,4 +26,11 @@ Rails.application.routes.draw do
 
   # Root
   root to: "home#index"
+
+  namespace :api do
+    namespace :v1 do
+      # GET /api/v1/next_sweep?address=... OR ?lat=..&lng=..
+      get 'next_sweep', to: 'sweeps#next'
+    end
+  end
 end
