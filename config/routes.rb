@@ -29,8 +29,8 @@ Rails.application.routes.draw do
 
   namespace :api do
     namespace :v1 do
-      # GET /api/v1/next_sweep?address=... OR ?lat=..&lng=..
-      get 'next_sweep', to: 'sweeps#next'
+      # GET /api/v1/search?address=... OR ?lat=..&lng=..
+      get 'search', to: 'sweeps#next'
     end
   end
 end
